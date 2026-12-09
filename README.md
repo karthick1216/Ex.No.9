@@ -374,4 +374,4 @@ Insert a screenshot from the generated video.
 
 ## RESULT
 
-The autonomous-driving scene was successfully analyzed and generated using different levels of text prompting. The outputs were compared based on vehicle movement, road environment, lighting, traffic, camera perspective, and visual quality. The advanced
+The autonomous-driving scene was successfully analyzed and generated using different levels of text prompting. The outputs were compared based on vehicle movement, road environment, lighting, traffic, camera perspective, and visual quality.
